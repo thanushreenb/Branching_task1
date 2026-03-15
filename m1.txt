@@ -1,2 +1,2 @@
-hello from master file 1
+hello from master file 1 and modified in branch1
 
